@@ -1,0 +1,12 @@
+{
+  "name": "shelly-learning-tools",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "用于学习的工具包",
+  "keywords": [
+    "shelly",
+    "dateFormat",
+    "escape"
+  ],
+  "license": "ISC"
+}
